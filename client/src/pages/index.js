@@ -1,0 +1,14 @@
+export {default as Welcome} from './Welcome.jsx';
+export {default as Login} from './Login.jsx';
+export {default as Dashboard} from './Dashboard.jsx';
+export {default as Home} from './Home.jsx';
+export {default as Products} from './Products.jsx';
+export {default as Sales} from './Sales.jsx';
+export {default as Users} from './Users.jsx';
+export {default as Add} from './Add.jsx';
+export {default as Edit} from './Edit.jsx';
+export {default as Delete} from './Delete.jsx';
+export {default as View} from './View.jsx';
+export {default as NotFound} from './NotFound.jsx';
+export {default as ProtectedRoute} from './ProtectedRoute.jsx';
+export {default as Logout} from './Logout.jsx'
